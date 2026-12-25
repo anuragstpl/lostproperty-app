@@ -2,7 +2,7 @@
 # Smoke test on an emulator: a day served by the autopilot, a day with wrong handovers, a day
 # where too few are served (it repeats), supplies, stories.
 PKG=com.anuragstpl.lostproperty
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-title
 connect
 js "JSON.stringify({banner: getComputedStyle(document.documentElement).getPropertyValue('--banner'), top: getComputedStyle(document.documentElement).getPropertyValue('--top'), text: __g.text().slice(0,60)})"
